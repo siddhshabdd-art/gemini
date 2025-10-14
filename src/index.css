@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+
+
+@keyframes scrollBackground {
+
+    0% {
+        background-position: -800px 0px;
+    }
+
+
+    100% {
+        background-position: 800px 0px;
+    }
+
+
+}
+
+
+
+
+
+@layer utilities {
+    .animate-scroll-bg {
+
+
+        animation: scrollBackground 5s linear infinite;
+    }
+}
